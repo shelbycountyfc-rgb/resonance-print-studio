@@ -1,0 +1,6 @@
+# SHA-256 checksums for the Resonance Print Studio 1.1.4 demo builds.
+61e0dd13f30937ad34e8e45f3001257d495b676256dca1a05dff040bc9635a74  ResonancePrintStudio-1.1.4-windows-x64-setup.exe
+f8a35fdd02f5ddc89ed58af6a46a6a073c9c2f176b13bea864ddb921e66a60f9  ResonancePrintStudio-1.1.4-windows-x64.exe
+4b348129a42f0caef4180a0db89308d022c604a540e6b737e6cb55b4a032a26c  resonance-print-studio-1.1.4-linux-x64
+7b3c7c7e488a761eafd242f4599a7455e951b9863f000cc78188af879dbbf25f  resonance-print-studio-1.1.4-x64.AppImage
+d0421c8cc50fb612b100bd24ae2c9473f69f47415903a76f15614ec1472b1207  resonance-print-studio_1.1.4_amd64.deb
